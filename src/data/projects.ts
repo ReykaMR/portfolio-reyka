@@ -1,0 +1,231 @@
+import { Project } from "@/types";
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    title: "Intern Registration System App",
+    description: "Aplikasi sistem pengelolaan magang",
+    longDescription:
+      "Platform intern registration system lengkap yang dibangun dengan teknologi react + bootstrap 5 untuk frontend dan express untuk backend serta mysql untuk database. Menyediakan pengalaman partisipan yang mudah untuk melakukan pendaftaran magang, dan pengelolaan semua manajemen untuk admin.",
+    technologies: ["React", "Bootstrap 5", "MySQL", "Node.js", "Express"],
+    imageUrl: "/images/projects/intern_registration_system_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/intern-registration-app",
+    features: [
+      "Responsive design untuk semua device",
+      "Sistem authentication & authorization",
+      "Dashboard untuk manajemen pelatihan",
+      "Manajemen keuangan",
+      "Manajemen seleksi dan penempatan",
+      "Manajemen program",
+      "Manajemen user",
+    ],
+    category: "Fullstack",
+  },
+  {
+    id: 2,
+    title: "Roti & Kopi Co App",
+    description:
+      "Platform UMKM roti dan kopi dengan fitur keranjang belanja dan pembayaran.",
+    longDescription:
+      "Platform UMKM lengkap yang dibangun dengan teknologi teknologi react + bootstrap 5 untuk frontend dan express untuk backend serta mysql untuk database. Menyediakan pengalaman belanja online yang smooth dengan fitur keranjang belanja, sistem pembayaran QR Code, dan dashboard admin untuk manajemen produk serta kasir untuk manajemen pembayaran.",
+    technologies: ["React", "Bootstrap 5", "MySQL", "Node.js", "Express"],
+    imageUrl: "/images/projects/roti_kopi_co_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/roti-kopi-co",
+    features: [
+      "Responsive design untuk semua device",
+      "Sistem authentication & authorization",
+      "Integration payment QR Code",
+      "Admin dashboard untuk manajemen produk",
+      "Kasir dashboard untuk manajemen pembayaran",
+      "Real-time inventory management",
+    ],
+    category: "Fullstack",
+  },
+  {
+    id: 3,
+    title: "News Aggregator App",
+    description:
+      "NewsHub adalah aplikasi web sederhana untuk menampilkan berita terkini dari berbagai sumber menggunakan NewsAPI.org.",
+    longDescription:
+      "Aplikasi web yang mengumpulkan berita dari berbagai sumber menggunakan NewsAPI.org. Pengguna dapat mencari berita berdasarkan kategori, kata kunci, dan sumber berita. Dilengkapi dengan fitur pencarian real-time dan tampilan yang responsive untuk pengalaman membaca berita yang optimal.",
+    technologies: [
+      "HTML 5",
+      "CSS 3",
+      "Javascript",
+      "PHP Native",
+      "Bootstrap 5",
+      "jQuery",
+      "News API",
+    ],
+    imageUrl: "/images/projects/news_aggregator_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/news-aggregator",
+    features: [
+      "Pencarian Berita berdasarkan kata kunci",
+      "Kategori Berita: Business, Technology, Sports, Health, Science, Entertainment, dll.",
+      "Filter Sumber & Bahasa (English & Indonesia)",
+      "Dark Mode toggle",
+      "Bookmark Artikel dengan penyimpanan di localStorage",
+      "Load More untuk memuat berita tambahan",
+      "Error Handling untuk koneksi API & data kosong",
+      "Responsive Design dengan Bootstrap 5",
+    ],
+    category: "Frontend",
+  },
+  {
+    id: 4,
+    title: "Weather Forecast App",
+    description:
+      "Aplikasi cuaca sederhana dengan OpenWeatherMap, Tailwind, jQuery, dan Chart.js",
+    longDescription:
+      "Aplikasi cuaca sederhana berbasis web yang menampilkan cuaca terkini dan prakiraan 5 hari ke depan. Dibuat menggunakan Tailwind CSS, jQuery 3.7, Chart.js, dan OpenWeatherMap API untuk mengambil data cuaca secara real-time. Menampilkan informasi detail seperti suhu, kelembaban, kecepatan angin, dan kondisi cuaca visual.",
+    technologies: [
+      "HTML 5",
+      "Tailwind CSS",
+      "Javascript",
+      "jQuery",
+      "Chart.js",
+      "OpenWeatherMap API",
+    ],
+    imageUrl: "/images/projects/weather_forecast_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/aplikasi-cuaca",
+    features: [
+      "Cari Kota - Ketik nama kota untuk melihat cuaca terkini",
+      "Lokasi Otomatis - Dapatkan cuaca sesuai posisi pengguna (geolocation)",
+      "Unit Suhu - Pilih antara Celsius (°C) atau Fahrenheit (°F)",
+      "Grafik Prakiraan - Lihat grafik suhu rata-rata harian 5 hari ke depan",
+      "Riwayat Pencarian - Riwayat tersimpan otomatis (localStorage)",
+      "Loading & Error Handling - Indikator loading & pesan error lebih informatif",
+    ],
+    category: "Frontend",
+  },
+  {
+    id: 5,
+    title: "Music Search App",
+    description:
+      "Pencarian musik sederhana menggunakan Deezer API (JSONP), HTML, Tailwind CSS, dan jQuery.",
+    longDescription:
+      "Aplikasi web sederhana yang memungkinkan pengguna mencari dan memutar preview lagu (30 detik) dari Deezer. Dibangun menggunakan Tailwind CSS, jQuery 3.7, dan Deezer API (JSONP). Pengguna dapat mencari artis, album, atau track dan mendengarkan preview sebelum memutuskan untuk mendengarkan lengkap di platform Deezer.",
+    technologies: [
+      "HTML 5",
+      "Tailwind CSS",
+      "Javascript",
+      "jQuery",
+      "Deezer API",
+    ],
+    imageUrl: "/images/projects/music_search_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/pencari-musik",
+    features: [
+      "Pencarian Lagu - Cari lagu, artis, atau album menggunakan Deezer API",
+      "Top Chart - Menampilkan lagu populer dari Deezer saat aplikasi dibuka",
+      "Mini Player - Play, pause, next, previous, progress bar, dan tampilan cover",
+      "Favorit - Simpan/hapus lagu favorit di localStorage",
+      "Riwayat Pencarian - Riwayat otomatis (maks 10 item) dengan opsi hapus",
+      "Bagikan - Salin link Deezer ke clipboard",
+      "Skeleton Loader & Loading Overlay - Indikator loading dan UX",
+    ],
+    category: "Frontend",
+  },
+  {
+    id: 6,
+    title: "Movie Search App",
+    description:
+      "Aplikasi pencari film sederhana dengan Bootstrap, jQuery, dan OMDb API",
+    longDescription:
+      "Aplikasi pencarian dan penayangan film terbaru berdasarkan tahun berjalan. Dibuat menggunakan Bootstrap 5.3, jQuery 3.7, dan API OMDb untuk mengambil data film secara real-time. Menyediakan informasi detail film termasuk rating, durasi, plot, cast, dan trailer yang embedded dari YouTube.",
+    technologies: [
+      "HTML 5",
+      "CSS 3",
+      "Javascript",
+      "Bootstrap 5",
+      "jQuery",
+      "OMDB API",
+    ],
+    imageUrl: "/images/projects/movie_search_web_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/pencari-film",
+    features: [
+      "Pencarian Real-time - Cari film berdasarkan judul dan tahun",
+      "Rekomendasi Film - Temukan film-film terbaru secara otomatis",
+      "Detail Lengkap - Lihat sinopsis, sutradara, pemain, dan rating IMDb",
+      "Responsive Design - Tampilan optimal di semua perangkat (mobile, tablet, desktop)",
+    ],
+    category: "Frontend",
+  },
+  {
+    id: 7,
+    title: "My Self App",
+    description:
+      "Aplikasi Android tentang diri saya sendiri, dibuat dengan Java di Android Studio. Menampilkan informasi pribadi, aktivitas, teman, galeri, musik, video, dan profil.",
+    longDescription:
+      "Aplikasi Android tentang diri saya sendiri, dibuat dengan Android Studio dan bahasa pemrograman Java. Aplikasi ini menampilkan informasi mengenai diri saya, aktivitas, teman, galeri, musik, video, dan kontak. Menggunakan ViewPager2 untuk navigasi yang smooth dan Meow Bottom Navigation untuk UI yang menarik.",
+    technologies: [
+      "Java",
+      "XML",
+      "Android Studio",
+      "View Pager 2",
+      "Meow Bottom Navigation Java",
+    ],
+    imageUrl: "/images/projects/my_self_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/MySelfApps",
+    features: [
+      "Profil pribadi dengan foto dan informasi",
+      "Galeri foto dengan grid layout",
+      "Pemutar musik dan video sederhana",
+      "Daftar teman dengan detail kontak",
+      "Navigasi bottom bar yang menarik",
+    ],
+    category: "Mobile",
+  },
+  {
+    id: 8,
+    title: "Movie Search App",
+    description:
+      "About Aplikasi Android untuk mencari film & TV show menggunakan OMDb API, dibuat dengan Kotlin di Android Studio. Fitur: splash screen, login, film populer, detail film, pencarian film/TV show, favorit, dan profil pengguna.",
+    longDescription:
+      "Aplikasi Android untuk pencarian film menggunakan API OMDb, dibuat dengan Android Studio dan bahasa pemrograman Kotlin. Aplikasi ini memiliki fitur lengkap mulai dari splash screen, login, pencarian film/TV show, hingga menyimpan film favorit. Menggunakan Room Database untuk penyimpanan lokal dan Retrofit untuk komunikasi API.",
+    technologies: [
+      "Kotlin",
+      "XML",
+      "Android Studio",
+      "OMDB API",
+      "Lottie",
+      "Room",
+      "Retrofit 2",
+    ],
+    imageUrl: "/images/projects/movie_search_mobile_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "https://github.com/ReykaMR/Bangrey-Movies-Trailer",
+    features: [
+      "Splash screen dengan animasi Lottie",
+      "Sistem login",
+      "Pencarian film dan TV show real-time",
+      "Fitur favorit dengan Room Database",
+      "Detail film lengkap dengan trailer",
+    ],
+    category: "Mobile",
+  },
+  {
+    id: 9,
+    title: "Hijaiyah Pronunciation App for Deaf Children",
+    description:
+      "Aplikasi pelatihan pengucapan huruf hijaiyah untuk anak berkebutuhan khusus tunarungu",
+    longDescription:
+      "Aplikasi Android untuk anak berkebutuhan khusus tunarungu melatih pengucapan huruf hijaiyah. Aplikasi ini dibuat menggunakan Android Studio yang dimana anak selain dapat melatih pengucapannya bisa juga melakukan pembelajaran bahasa isyarat huruf hijaiyah dalam bentuk media pembelajaran berbasis mobile. Dilengkapi dengan Google Speech API untuk evaluasi pengucapan.",
+    technologies: ["Java", "XML", "Android Studio", "Google Speech API"],
+    imageUrl: "/images/projects/hijaiyah_pronunciation_v2.png",
+    liveDemoUrl: "#",
+    sourceCodeUrl: "#",
+    features: [
+      "Bahasa isyarat untuk setiap huruf",
+      "Evaluasi pengucapan dengan Google Speech API",
+      "Tampilan yang ramah anak dan colorful",
+    ],
+    category: "Mobile",
+  },
+];
