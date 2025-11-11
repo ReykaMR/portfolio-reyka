@@ -9,7 +9,7 @@ export const projects: Project[] = [
       "Platform intern registration system lengkap yang dibangun dengan teknologi react + bootstrap 5 untuk frontend dan express untuk backend serta mysql untuk database. Menyediakan pengalaman partisipan yang mudah untuk melakukan pendaftaran magang, dan pengelolaan semua manajemen untuk admin.",
     technologies: ["React", "Bootstrap 5", "MySQL", "Node.js", "Express"],
     imageUrl: "/images/projects/intern_registration_system_v2.png",
-    liveDemoUrl: "#",
+    liveDemoUrl: "https://najwa.fitalenta.co.id/",
     sourceCodeUrl: "https://github.com/ReykaMR/intern-registration-app",
     features: [
       "Responsive design untuk semua device",
@@ -90,7 +90,7 @@ export const projects: Project[] = [
       "OpenWeatherMap API",
     ],
     imageUrl: "/images/projects/weather_forecast_v2.png",
-    liveDemoUrl: "#",
+    liveDemoUrl: "https://reykamr.github.io/aplikasi-cuaca/",
     sourceCodeUrl: "https://github.com/ReykaMR/aplikasi-cuaca",
     features: [
       "Cari Kota - Ketik nama kota untuk melihat cuaca terkini",
@@ -117,7 +117,7 @@ export const projects: Project[] = [
       "Deezer API",
     ],
     imageUrl: "/images/projects/music_search_v2.png",
-    liveDemoUrl: "#",
+    liveDemoUrl: "https://reykamr.github.io/pencari-musik/",
     sourceCodeUrl: "https://github.com/ReykaMR/pencari-musik",
     features: [
       "Pencarian Lagu - Cari lagu, artis, atau album menggunakan Deezer API",
@@ -146,7 +146,7 @@ export const projects: Project[] = [
       "OMDB API",
     ],
     imageUrl: "/images/projects/movie_search_web_v2.png",
-    liveDemoUrl: "#",
+    liveDemoUrl: "https://reykamr.github.io/pencari-film/",
     sourceCodeUrl: "https://github.com/ReykaMR/pencari-film",
     features: [
       "Pencarian Real-time - Cari film berdasarkan judul dan tahun",
