@@ -153,7 +153,7 @@ export const Hero = ({ scrollToSection }: HeroProps) => {
                 </div>
 
                 <Image
-                  src="/images/photo/profile_v3_new.png"
+                  src="/images/photo/profile_v5.png"
                   alt="Reyka Mochammad Raihan"
                   fill
                   className="rounded-full object-cover"
