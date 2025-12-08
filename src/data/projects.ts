@@ -3,12 +3,12 @@ import { Project } from "@/types";
 export const projects: Project[] = [
   {
     id: 1,
-    title: "Intern Registration System App",
+    title: "Intern Registration System",
     description: "Aplikasi sistem pengelolaan magang",
     longDescription:
       "Platform intern registration system lengkap yang dibangun dengan teknologi react + bootstrap 5 untuk frontend dan express untuk backend serta mysql untuk database. Menyediakan pengalaman partisipan yang mudah untuk melakukan pendaftaran magang, dan pengelolaan semua manajemen untuk admin.",
     technologies: ["React", "Bootstrap 5", "MySQL", "Node.js", "Express"],
-    imageUrl: "/images/projects/intern_registration_system_v2.png",
+    imageUrl: "/images/projects/intern_registration_system_v1.webp",
     liveDemoUrl: "https://najwa.fitalenta.co.id/",
     sourceCodeUrl: "https://github.com/ReykaMR/intern-registration-app",
     features: [
@@ -24,13 +24,13 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    title: "Roti & Kopi Co App",
+    title: "Roti & Kopi Co",
     description:
-      "Platform UMKM roti dan kopi dengan fitur keranjang belanja dan pembayaran.",
+      "Platform F&B (Food & Beverage) roti dan kopi dengan fitur keranjang belanja serta pembayaran.",
     longDescription:
-      "Platform UMKM lengkap yang dibangun dengan teknologi teknologi react + bootstrap 5 untuk frontend dan express untuk backend serta mysql untuk database. Menyediakan pengalaman belanja online yang smooth dengan fitur keranjang belanja, sistem pembayaran QR Code, dan dashboard admin untuk manajemen produk serta kasir untuk manajemen pembayaran.",
+      "Platform F&B (Food & Beverage) yang dibangun menggunakan React dan Bootstrap 5 untuk frontend, Express untuk backend, serta MySQL sebagai database. Sistem ini menyediakan pengalaman belanja online dengan fitur keranjang belanja, pembayaran melalui QR Code, dashboard admin untuk manajemen produk, serta modul kasir untuk pengelolaan transaksi.",
     technologies: ["React", "Bootstrap 5", "MySQL", "Node.js", "Express"],
-    imageUrl: "/images/projects/roti_kopi_co_v2.png",
+    imageUrl: "/images/projects/roti_kopi_co_v1.webp",
     liveDemoUrl: "#",
     sourceCodeUrl: "https://github.com/ReykaMR/roti-kopi-co",
     features: [
@@ -45,7 +45,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    title: "News Aggregator App",
+    title: "News Aggregator",
     description:
       "NewsHub adalah aplikasi web sederhana untuk menampilkan berita terkini dari berbagai sumber menggunakan NewsAPI.org.",
     longDescription:
@@ -59,7 +59,7 @@ export const projects: Project[] = [
       "jQuery",
       "News API",
     ],
-    imageUrl: "/images/projects/news_aggregator_v2.png",
+    imageUrl: "/images/projects/news_aggregator_v1.webp",
     liveDemoUrl: "#",
     sourceCodeUrl: "https://github.com/ReykaMR/news-aggregator",
     features: [
@@ -76,7 +76,7 @@ export const projects: Project[] = [
   },
   {
     id: 4,
-    title: "Weather Forecast App",
+    title: "Weather Forecast",
     description:
       "Aplikasi cuaca sederhana dengan OpenWeatherMap, Tailwind, jQuery, dan Chart.js",
     longDescription:
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       "Chart.js",
       "OpenWeatherMap API",
     ],
-    imageUrl: "/images/projects/weather_forecast_v2.png",
+    imageUrl: "/images/projects/weather_forecast_v1.webp",
     liveDemoUrl: "https://reykamr.github.io/aplikasi-cuaca/",
     sourceCodeUrl: "https://github.com/ReykaMR/aplikasi-cuaca",
     features: [
@@ -104,7 +104,7 @@ export const projects: Project[] = [
   },
   {
     id: 5,
-    title: "Music Search App",
+    title: "Music Search",
     description:
       "Pencarian musik sederhana menggunakan Deezer API (JSONP), HTML, Tailwind CSS, dan jQuery.",
     longDescription:
@@ -116,7 +116,7 @@ export const projects: Project[] = [
       "jQuery",
       "Deezer API",
     ],
-    imageUrl: "/images/projects/music_search_v2.png",
+    imageUrl: "/images/projects/music_search_v1.webp",
     liveDemoUrl: "https://reykamr.github.io/pencari-musik/",
     sourceCodeUrl: "https://github.com/ReykaMR/pencari-musik",
     features: [
@@ -132,7 +132,7 @@ export const projects: Project[] = [
   },
   {
     id: 6,
-    title: "Movie Search App",
+    title: "Movie Search",
     description:
       "Aplikasi pencari film sederhana dengan Bootstrap, jQuery, dan OMDb API",
     longDescription:
@@ -145,7 +145,7 @@ export const projects: Project[] = [
       "jQuery",
       "OMDB API",
     ],
-    imageUrl: "/images/projects/movie_search_web_v2.png",
+    imageUrl: "/images/projects/movie_search_web_v1.webp",
     liveDemoUrl: "https://reykamr.github.io/pencari-film/",
     sourceCodeUrl: "https://github.com/ReykaMR/pencari-film",
     features: [
@@ -170,7 +170,7 @@ export const projects: Project[] = [
       "View Pager 2",
       "Meow Bottom Navigation Java",
     ],
-    imageUrl: "/images/projects/my_self_v2.png",
+    imageUrl: "/images/projects/my_self_v1.webp",
     liveDemoUrl: "#",
     sourceCodeUrl: "https://github.com/ReykaMR/MySelfApps",
     features: [
@@ -198,7 +198,7 @@ export const projects: Project[] = [
       "Room",
       "Retrofit 2",
     ],
-    imageUrl: "/images/projects/movie_search_mobile_v2.png",
+    imageUrl: "/images/projects/movie_search_mobile_v1.webp",
     liveDemoUrl: "#",
     sourceCodeUrl: "https://github.com/ReykaMR/Bangrey-Movies-Trailer",
     features: [
@@ -218,7 +218,7 @@ export const projects: Project[] = [
     longDescription:
       "Aplikasi Android untuk anak berkebutuhan khusus tunarungu melatih pengucapan huruf hijaiyah. Aplikasi ini dibuat menggunakan Android Studio yang dimana anak selain dapat melatih pengucapannya bisa juga melakukan pembelajaran bahasa isyarat huruf hijaiyah dalam bentuk media pembelajaran berbasis mobile. Dilengkapi dengan Google Speech API untuk evaluasi pengucapan.",
     technologies: ["Java", "XML", "Android Studio", "Google Speech API"],
-    imageUrl: "/images/projects/hijaiyah_pronunciation_v2.png",
+    imageUrl: "/images/projects/hijaiyah_pronunciation_v1.webp",
     liveDemoUrl: "#",
     sourceCodeUrl: "#",
     features: [
